@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import ResortGallery from "./ResortGallery";
 
 const bookingLink = "https://wa.me/254794000020";
 const airportPickupLink = `${bookingLink}?text=${encodeURIComponent("Hello, I would like to enquire about airport pickup.")}`;
@@ -22,8 +23,8 @@ const rooms = [
     name: "Standard",
     detail: "A considered, comfortable retreat for solo travellers and couples.",
     image:
-      "/room-standard.jpeg",
-    alt: "White bed dressed with charcoal cushions and folded towels",
+      "/room-standard-replacement.jpg",
+    alt: "Double bed dressed in white linen and teal cushions on a wooden bed frame",
     size: "25 sqm",
     bed: "1 bed",
   },
@@ -31,8 +32,8 @@ const rooms = [
     name: "Deluxe",
     detail: "More room to unwind, with thoughtful details and garden views.",
     image:
-      "/room-deluxe.jpeg",
-    alt: "Double bed with a timber frame beneath a pendant light",
+      "/room-deluxe-replacement.jpg",
+    alt: "A sitting area with a gray sofa beside a compact workspace",
     size: "32 sqm",
     bed: "1 queen bed",
   },
@@ -40,8 +41,8 @@ const rooms = [
     name: "Family",
     detail: "A generous stay made for slow mornings and longer escapes.",
     image:
-      "/room-deluxe-double.jpeg",
-    alt: "Bright guest room with a large bed and bedside table",
+      "/room-family-replacement.jpg",
+    alt: "Family room with sleeping and sitting areas",
     size: "38 sqm",
     bed: "1 king bed",
   },
@@ -114,9 +115,10 @@ export default function ResortHome() {
           <span>{menuOpen ? "Close" : "Menu"}</span><span aria-hidden="true">{menuOpen ? "×" : "＋"}</span>
         </button>
         <nav id="primary-navigation" className={`primary-nav${menuOpen ? " is-open" : ""}`} aria-label="Main navigation">
-          <a href={airportPickupLink} target="_blank" rel="noreferrer" onClick={() => setMenuOpen(false)}>Transport</a>
+          <a href="#transport" onClick={() => setMenuOpen(false)}>Transport</a>
           <a href="#experiences" onClick={() => setMenuOpen(false)}>Restaurant</a>
           <a href="#stay" onClick={() => setMenuOpen(false)}>Booking/Rooms</a>
+          <a href="#gallery" onClick={() => setMenuOpen(false)}>Gallery</a>
           <a href="#gather" onClick={() => setMenuOpen(false)}>Conference</a>
           <a className="nav-book" href={bookingLink} target="_blank" rel="noreferrer">Enquire &nbsp;↗</a>
         </nav>
@@ -130,7 +132,7 @@ export default function ResortHome() {
           <p className="eyebrow eyebrow-light"><span /> A WARM WELCOME, BY THE LAKE</p>
           <h1 id="hero-title">Find your<br /><em>place to pause.</em></h1>
           <p className="hero-intro">A thoughtful stay in the heart of Kisumu—where Kenyan hospitality, unhurried moments, and the spirit of Lake Victoria meet.</p>
-          <a className="button button-light" href={bookingLink} target="_blank" rel="noreferrer">Book NOW <span aria-hidden="true">↗</span></a>
+          <a className="button button-red" href="#availability">Book NOW <span aria-hidden="true">↗</span></a>
         </div>
         <div className="hero-bottom"><span>5 MINUTES FROM KISUMU INTERNATIONAL AIRPORT</span><a href="#story">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
         <div className="hero-side-note">WESTERN KENYA&nbsp; / &nbsp;00°06′S 34°45′E</div>
@@ -161,12 +163,24 @@ export default function ResortHome() {
         <div className="stat-row"><div><strong>5 <small>min</small></strong><span>from Kisumu International Airport</span></div><div><strong>5</strong><span>conference facilities available</span></div><div><strong>2024</strong><span>welcoming guests since</span></div><a className="text-link" href="tel:+254794000020">Talk to our team <span aria-hidden="true">↗</span></a></div>
       </section>
 
+      <section className="transport-section" id="transport" aria-labelledby="transport-title">
+        <div className="transport-content">
+          <p className="eyebrow eyebrow-light">ARRIVE WITH EASE</p>
+          <h2 id="transport-title">Your journey<br />starts <em>here.</em></h2>
+          <p>Ask our team about an airport pick-up or local transfer, and arrange your ride directly on WhatsApp.</p>
+          <a className="button button-light" href={airportPickupLink} target="_blank" rel="noreferrer">Book your transfer on WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+        <div className="transport-image" role="img" aria-label="Two vehicles parked outside the resort with staff nearby" />
+      </section>
+
       <section className="stay-section section-pad" id="stay">
         <div className="section-kicker"><span>02 / REST EASY</span><span>ROOMS &amp; SUITES</span></div>
         <div className="section-heading-row"><div><p className="eyebrow">YOUR ROOM IS READY</p><h2>Stay a little <em>longer.</em></h2></div><p>Settle into a space that feels considered, comfortable, and entirely your own.</p></div>
         <div className="room-grid">{rooms.map((room, index) => <article className="room-card" key={room.name}><a className="room-image" href="#availability" onClick={() => setSelectedRoom(room.name)} aria-label={`Choose dates for the ${room.name}`}><Image src={room.image} alt={room.alt} fill sizes="(max-width: 640px) 100vw, 33vw" /><span className="image-index">0{index + 1}</span><span className="image-arrow" aria-hidden="true">↗</span></a><div className="room-card-content"><div className="room-title-row"><h3>{room.name}</h3><span>{room.size}</span></div><p>{room.detail}</p><div className="room-bottom"><span>{room.bed}</span><a href="#availability" onClick={() => setSelectedRoom(room.name)} aria-label={`Choose dates for the ${room.name}`}>CHECK DATES <span aria-hidden="true">↗</span></a></div></div></article>)}</div>
         <div className="stay-footnote"><span>Every stay comes with the little things that make a difference.</span><span>Choose dates above to send an availability request to our WhatsApp team.</span></div>
       </section>
+
+      <ResortGallery />
 
       <section className="experience-section section-pad" id="experiences">
         <div className="section-kicker"><span>03 / MORE TO EXPERIENCE</span><span>MADE FOR YOUR MOMENT</span></div>
