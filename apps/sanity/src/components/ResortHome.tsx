@@ -23,8 +23,8 @@ const rooms = [
     name: "Standard",
     detail: "A considered, comfortable retreat for solo travellers and couples.",
     image:
-      "/room-standard.jpeg",
-    alt: "White bed dressed with charcoal cushions and folded towels",
+      "/room-standard-replacement.jpg",
+    alt: "Double bed dressed in white linen and teal cushions on a wooden bed frame",
     size: "25 sqm",
     bed: "1 bed",
   },
@@ -32,8 +32,8 @@ const rooms = [
     name: "Deluxe",
     detail: "More room to unwind, with thoughtful details and garden views.",
     image:
-      "/room-deluxe.jpeg",
-    alt: "Double bed with a timber frame beneath a pendant light",
+      "/room-deluxe-replacement.jpg",
+    alt: "A sitting area with a gray sofa beside a compact workspace",
     size: "32 sqm",
     bed: "1 queen bed",
   },
@@ -41,8 +41,8 @@ const rooms = [
     name: "Family",
     detail: "A generous stay made for slow mornings and longer escapes.",
     image:
-      "/room-deluxe-double.jpeg",
-    alt: "Bright guest room with a large bed and bedside table",
+      "/room-family-replacement.jpg",
+    alt: "Family room with sleeping and sitting areas",
     size: "38 sqm",
     bed: "1 king bed",
   },
