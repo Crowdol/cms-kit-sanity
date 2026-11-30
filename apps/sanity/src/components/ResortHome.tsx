@@ -18,7 +18,7 @@ const formatBookingDate = (date: string) =>
 
 const rooms = [
   {
-    name: "Standard Room",
+    name: "Standard",
     detail: "A considered, comfortable retreat for solo travellers and couples.",
     image:
       "/room-standard.jpeg",
@@ -27,7 +27,7 @@ const rooms = [
     bed: "1 bed",
   },
   {
-    name: "Deluxe Room",
+    name: "Deluxe",
     detail: "More room to unwind, with thoughtful details and garden views.",
     image:
       "/room-deluxe.jpeg",
@@ -36,7 +36,7 @@ const rooms = [
     bed: "1 queen bed",
   },
   {
-    name: "Deluxe Double",
+    name: "Family",
     detail: "A generous stay made for slow mornings and longer escapes.",
     image:
       "/room-deluxe-double.jpeg",
@@ -129,7 +129,7 @@ export default function ResortHome() {
           <p className="eyebrow eyebrow-light"><span /> A WARM WELCOME, BY THE LAKE</p>
           <h1 id="hero-title">Find your<br /><em>place to pause.</em></h1>
           <p className="hero-intro">A thoughtful stay in the heart of Kisumu—where Kenyan hospitality, unhurried moments, and the spirit of Lake Victoria meet.</p>
-          <a className="button button-light" href="#stay">Discover the resort <span aria-hidden="true">↘</span></a>
+          <a className="button button-light" href={bookingLink} target="_blank" rel="noreferrer">Book NOW <span aria-hidden="true">↗</span></a>
         </div>
         <div className="hero-bottom"><span>5 MINUTES FROM KISUMU INTERNATIONAL AIRPORT</span><a href="#story">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
         <div className="hero-side-note">WESTERN KENYA&nbsp; / &nbsp;00°06′S 34°45′E</div>
