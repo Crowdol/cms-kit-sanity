@@ -8,12 +8,12 @@
   --color-bgColor: #f7f5ef;
   --color-textColor: #242a25;
   --color-textSecondaryColor: #686e65;
-  --color-primaryColor: #425b48;
-  --color-primaryLightColor: #e4e9df;
+  --color-primaryColor: #0a2057;
+  --color-primaryLightColor: #e5eaf4;
   --color-resort-cream: #f7f5ef;
   --color-resort-paper: #eeece4;
   --color-resort-ink: #242a25;
-  --color-resort-moss: #425b48;
+  --color-resort-navy: #0a2057;
   --color-resort-gold: #b69a62;
   --spacing-sectionBase: var(--section-margin-base);
   --spacing-sectionLarge: var(--section-margin-large);
@@ -31,7 +31,7 @@
   --resort-paper: #eeece4;
   --resort-ink: #242a25;
   --resort-muted: #72776f;
-  --resort-moss: #425b48;
+  --resort-navy: #0a2057;
   --resort-gold: #b69a62;
 }
 
@@ -45,7 +45,7 @@ body { margin: 0; background: var(--resort-cream); color: var(--resort-ink); fon
 a { color: inherit; text-decoration: none; }
 button, input, select { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
-::selection { background: #d8dfd0; color: var(--resort-ink); }
+::selection { background: #dce3f1; color: var(--resort-ink); }
 
 .site-header { position: absolute; inset: 0 0 auto; z-index: 5; display: flex; align-items: center; justify-content: space-between; padding: 25px clamp(22px, 5.3vw, 84px); color: white; border-bottom: 1px solid rgb(255 255 255 / 22%); }
 .brand { display: inline-flex; align-items: center; color: inherit; }
@@ -57,14 +57,14 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .nav-book { padding: 13px 18px; border: 1px solid rgb(255 255 255 / 65%); transition: color .2s ease, background .2s ease; }
 .nav-book:hover { color: var(--resort-ink); background: white; opacity: 1 !important; }
 .menu-toggle { display: none; }
-.hero { position: relative; min-height: min(850px, 92vh); min-height: min(850px, 92svh); display: flex; align-items: center; overflow: hidden; color: white; background: #46554b; }
+.hero { position: relative; min-height: min(850px, 92vh); min-height: min(850px, 92svh); display: flex; align-items: center; overflow: hidden; color: white; background: #344363; }
 .hero-image, .hero-shade, .gather-image, .gather-shade { position: absolute; inset: 0; }
 .hero-image { background-image: url('/grand-alton-hero.jpeg'); background-position: center 49%; background-size: cover; transform: scale(1.015); }
-.hero-shade { background: linear-gradient(90deg, rgb(18 30 23 / 69%) 0%, rgb(18 30 23 / 37%) 48%, rgb(18 30 23 / 10%) 100%), linear-gradient(0deg, rgb(18 30 23 / 38%), transparent 35%); }
+.hero-shade { background: linear-gradient(90deg, rgb(8 21 51 / 69%) 0%, rgb(8 21 51 / 37%) 48%, rgb(8 21 51 / 10%) 100%), linear-gradient(0deg, rgb(8 21 51 / 38%), transparent 35%); }
 .hero-meta, .hero-bottom { position: absolute; z-index: 1; left: clamp(24px, 5.3vw, 84px); right: clamp(24px, 5.3vw, 84px); display: flex; justify-content: space-between; font-size: 9px; letter-spacing: .18em; }
 .hero-meta { top: 116px; }
 .hero-content { position: relative; z-index: 1; width: min(690px, 80%); margin: 65px 0 0 clamp(24px, 10.5vw, 168px); }
-.eyebrow { display: block; color: var(--resort-moss); font-size: 9px; font-weight: 600; letter-spacing: .19em; line-height: 1.5; }
+.eyebrow { display: block; color: var(--resort-navy); font-size: 9px; font-weight: 600; letter-spacing: .19em; line-height: 1.5; }
 .eyebrow-light { color: rgb(255 255 255 / 82%); }
 .eyebrow span { display: inline-block; width: 22px; height: 1px; margin: 0 9px 3px 0; background: currentColor; }
 .hero h1, .story h2, .section-heading-row h2, .experience-heading h2, .gather-content h2 { margin: 23px 0; font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.055em; }
@@ -76,8 +76,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .button span { font-size: 15px; }
 .button-light { color: var(--resort-ink); background: var(--resort-cream); }
 .button-light:hover { background: white; }
-.button-dark { color: white; background: var(--resort-moss); }
-.button-dark:hover { background: #33483a; }
+.button-dark { color: white; background: var(--resort-navy); }
+.button-dark:hover { background: #07183f; }
 .hero-bottom { bottom: 32px; align-items: center; color: rgb(255 255 255 / 86%); }
 .hero-bottom a { display: inline-flex; align-items: center; gap: 12px; }
 .hero-side-note { position: absolute; z-index: 1; right: 22px; top: 47%; writing-mode: vertical-rl; color: rgb(255 255 255 / 75%); font-size: 8px; letter-spacing: .15em; }
@@ -107,7 +107,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .story-photo-main figcaption { position: absolute; bottom: 18px; left: 20px; color: white; font-size: 8px; letter-spacing: .17em; }
 .story-photo-detail { height: 290px; margin-bottom: 0; }
 .story-note { position: absolute; right: 0; bottom: -42px; display: flex; align-items: center; gap: 17px; padding: 18px 22px; background: var(--resort-paper); }
-.note-mark { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid var(--resort-gold); border-radius: 50%; color: var(--resort-moss); font-family: Georgia, serif; font-size: 12px; letter-spacing: -1px; }
+.note-mark { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid var(--resort-gold); border-radius: 50%; color: var(--resort-navy); font-family: Georgia, serif; font-size: 12px; letter-spacing: -1px; }
 .story-note p { margin: 0; font-family: Georgia, serif; font-size: 14px; line-height: 1.4; }
 .note-rule { width: 28px; height: 1px; background: var(--resort-gold); }
 .stat-row { display: grid; grid-template-columns: repeat(3, 1fr) auto; align-items: center; gap: 20px; padding-top: 72px; margin-top: 38px; border-top: 1px solid #d8d6cc; }
@@ -150,9 +150,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .experience-caption p { max-width: 410px; margin: 8px 0 0; color: var(--resort-muted); font-size: 11px; line-height: 1.7; }
 .round-link { flex: 0 0 auto; display: grid; place-items: center; align-self: center; width: 42px; height: 42px; border: 1px solid #c9c7bc; border-radius: 50%; transition: background .2s ease; }
 .round-link:hover { background: var(--resort-paper); }
-.gather-section { position: relative; display: flex; align-items: center; min-height: 570px; overflow: hidden; color: white; background: #49584d; }
+.gather-section { position: relative; display: flex; align-items: center; min-height: 570px; overflow: hidden; color: white; background: #354462; }
 .gather-image { background-image: url('https://hebbkx1anhila5yf.public.blob.vercel-storage.com/con1-aA3p7xMv9GMK8ksGoHRMLDSkUvDVX5.jpg'); background-position: center 55%; background-size: cover; }
-.gather-shade { background: linear-gradient(90deg, rgb(19 30 23 / 72%), rgb(19 30 23 / 25%) 70%), linear-gradient(0deg, rgb(19 30 23 / 24%), transparent 40%); }
+.gather-shade { background: linear-gradient(90deg, rgb(8 21 51 / 72%), rgb(8 21 51 / 25%) 70%), linear-gradient(0deg, rgb(8 21 51 / 24%), transparent 40%); }
 .gather-content { position: relative; z-index: 1; width: min(670px, 78%); margin-left: clamp(24px, 12vw, 190px); padding: 80px 0; }
 .gather-content .eyebrow { margin-bottom: 19px; }
 .gather-content h2 { margin: 0; font-size: clamp(52px, 7vw, 92px); }
@@ -168,7 +168,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .footer-column > a:hover { color: var(--resort-ink); }
 .footer-column > a:last-child:not(:first-child) { font-size: 11px; letter-spacing: .08em; }
 .footer-book { position: relative; align-self: start; padding: 17px; border: 1px solid #d4d1c6; font-family: Georgia, serif; font-size: 18px; line-height: 1.35; }
-.footer-book > span { display: block; margin-top: 25px; color: var(--resort-moss); font-family: Arial, sans-serif; font-size: 15px; }
+.footer-book > span { display: block; margin-top: 25px; color: var(--resort-navy); font-family: Arial, sans-serif; font-size: 15px; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 15px; padding-top: 17px; border-top: 1px solid #d4d1c6; color: var(--resort-muted); font-size: 12px; line-height: 1.6; letter-spacing: .06em; }
 .footer-bottom a { color: var(--resort-ink); }
 
@@ -194,13 +194,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .footer-brand .brand-logo { width: 155px; height: 89px; }
   .menu-toggle { display: inline-flex; align-items: center; gap: 10px; padding: 10px 0 10px 12px; border: 0; color: white; background: transparent; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; cursor: pointer; }
   .menu-toggle span:last-child { font-size: 18px; }
-  .primary-nav { position: absolute; top: 100%; left: 0; right: 0; display: none; align-items: stretch; gap: 0; padding: 6px 20px 18px; background: #34473a; font-size: 10px; }
+  .primary-nav { position: absolute; top: 100%; left: 0; right: 0; display: none; align-items: stretch; gap: 0; padding: 6px 20px 18px; background: #07183f; font-size: 10px; }
   .primary-nav.is-open { display: flex; flex-direction: column; }
   .primary-nav a:not(.nav-book) { padding: 15px 0; border-bottom: 1px solid rgb(255 255 255 / 18%); }
   .nav-book { align-self: flex-start; margin-top: 14px; }
   .hero { min-height: 720px; min-height: 89svh; align-items: center; }
   .hero-image { background-position: 56% center; }
-  .hero-shade { background: linear-gradient(90deg, rgb(18 30 23 / 68%), rgb(18 30 23 / 23%)), linear-gradient(0deg, rgb(18 30 23 / 42%), transparent 38%); }
+  .hero-shade { background: linear-gradient(90deg, rgb(8 21 51 / 68%), rgb(8 21 51 / 23%)), linear-gradient(0deg, rgb(8 21 51 / 42%), transparent 38%); }
   .hero-meta { top: 92px; font-size: 7px; }
   .hero-content { width: calc(100% - 48px); margin: 38px 24px 0; }
   .hero h1 { font-size: clamp(62px, 15vw, 94px); }
