@@ -49,7 +49,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 .site-header { position: absolute; inset: 0 0 auto; z-index: 5; display: flex; align-items: center; justify-content: space-between; padding: 25px clamp(22px, 5.3vw, 84px); color: white; border-bottom: 1px solid rgb(255 255 255 / 22%); }
 .brand { display: inline-flex; align-items: center; color: inherit; }
-.brand-logo { display: block; width: 130px; height: 75px; object-fit: contain; object-position: center; filter: brightness(0) invert(1); }
+.brand-logo { display: block; width: 130px; height: 75px; object-fit: contain; object-position: center; filter: brightness(0) saturate(100%) invert(68%) sepia(34%) saturate(1135%) hue-rotate(192deg) brightness(105%) contrast(102%); }
 .footer-brand .brand-logo { width: 172px; height: 99px; filter: none; }
 .primary-nav { display: flex; align-items: center; gap: clamp(20px, 3vw, 46px); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
 .primary-nav a:not(.nav-book) { transition: opacity .2s ease; }
@@ -166,6 +166,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .footer-column .eyebrow { margin-bottom: 6px; }
 .footer-column p, .footer-column > a { margin: 0; color: var(--resort-muted); font-size: 12px; line-height: 1.8; }
 .footer-column > a:hover { color: var(--resort-ink); }
+.footer-column > a.footer-contact-link { display: inline-flex; align-items: center; gap: 9px; }
+.footer-contact-link svg { flex: 0 0 auto; }
 .footer-column > a:last-child:not(:first-child) { font-size: 11px; letter-spacing: .08em; }
 .footer-book { position: relative; align-self: start; padding: 17px; border: 1px solid #d4d1c6; font-family: Georgia, serif; font-size: 18px; line-height: 1.35; }
 .footer-book > span { display: block; margin-top: 25px; color: var(--resort-navy); font-family: Arial, sans-serif; font-size: 15px; }
