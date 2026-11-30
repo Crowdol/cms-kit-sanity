@@ -166,6 +166,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .footer-column .eyebrow { margin-bottom: 6px; }
 .footer-column p, .footer-column > a { margin: 0; color: var(--resort-muted); font-size: 12px; line-height: 1.8; }
 .footer-column > a:hover { color: var(--resort-ink); }
+.footer-column > a.footer-contact-link { display: inline-flex; align-items: center; gap: 9px; }
+.footer-contact-link svg { flex: 0 0 auto; }
 .footer-column > a:last-child:not(:first-child) { font-size: 11px; letter-spacing: .08em; }
 .footer-book { position: relative; align-self: start; padding: 17px; border: 1px solid #d4d1c6; font-family: Georgia, serif; font-size: 18px; line-height: 1.35; }
 .footer-book > span { display: block; margin-top: 25px; color: var(--resort-navy); font-family: Arial, sans-serif; font-size: 15px; }
