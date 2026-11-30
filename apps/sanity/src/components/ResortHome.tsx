@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import ResortGallery from "./ResortGallery";
 
 const bookingLink = "https://wa.me/254794000020";
 const airportPickupLink = `${bookingLink}?text=${encodeURIComponent("Hello, I would like to enquire about airport pickup.")}`;
@@ -114,9 +115,10 @@ export default function ResortHome() {
           <span>{menuOpen ? "Close" : "Menu"}</span><span aria-hidden="true">{menuOpen ? "×" : "＋"}</span>
         </button>
         <nav id="primary-navigation" className={`primary-nav${menuOpen ? " is-open" : ""}`} aria-label="Main navigation">
-          <a href={airportPickupLink} target="_blank" rel="noreferrer" onClick={() => setMenuOpen(false)}>Transport</a>
+          <a href="#transport" onClick={() => setMenuOpen(false)}>Transport</a>
           <a href="#experiences" onClick={() => setMenuOpen(false)}>Restaurant</a>
           <a href="#stay" onClick={() => setMenuOpen(false)}>Booking/Rooms</a>
+          <a href="#gallery" onClick={() => setMenuOpen(false)}>Gallery</a>
           <a href="#gather" onClick={() => setMenuOpen(false)}>Conference</a>
           <a className="nav-book" href={bookingLink} target="_blank" rel="noreferrer">Enquire &nbsp;↗</a>
         </nav>
@@ -161,12 +163,24 @@ export default function ResortHome() {
         <div className="stat-row"><div><strong>5 <small>min</small></strong><span>from Kisumu International Airport</span></div><div><strong>5</strong><span>conference facilities available</span></div><div><strong>2024</strong><span>welcoming guests since</span></div><a className="text-link" href="tel:+254794000020">Talk to our team <span aria-hidden="true">↗</span></a></div>
       </section>
 
+      <section className="transport-section" id="transport" aria-labelledby="transport-title">
+        <div className="transport-content">
+          <p className="eyebrow eyebrow-light">ARRIVE WITH EASE</p>
+          <h2 id="transport-title">Your journey<br />starts <em>here.</em></h2>
+          <p>Ask our team about an airport pick-up or local transfer, and arrange your ride directly on WhatsApp.</p>
+          <a className="button button-light" href={airportPickupLink} target="_blank" rel="noreferrer">Book your transfer on WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+        <div className="transport-image" role="img" aria-label="Two vehicles parked outside the resort with staff nearby" />
+      </section>
+
       <section className="stay-section section-pad" id="stay">
         <div className="section-kicker"><span>02 / REST EASY</span><span>ROOMS &amp; SUITES</span></div>
         <div className="section-heading-row"><div><p className="eyebrow">YOUR ROOM IS READY</p><h2>Stay a little <em>longer.</em></h2></div><p>Settle into a space that feels considered, comfortable, and entirely your own.</p></div>
         <div className="room-grid">{rooms.map((room, index) => <article className="room-card" key={room.name}><a className="room-image" href="#availability" onClick={() => setSelectedRoom(room.name)} aria-label={`Choose dates for the ${room.name}`}><Image src={room.image} alt={room.alt} fill sizes="(max-width: 640px) 100vw, 33vw" /><span className="image-index">0{index + 1}</span><span className="image-arrow" aria-hidden="true">↗</span></a><div className="room-card-content"><div className="room-title-row"><h3>{room.name}</h3><span>{room.size}</span></div><p>{room.detail}</p><div className="room-bottom"><span>{room.bed}</span><a href="#availability" onClick={() => setSelectedRoom(room.name)} aria-label={`Choose dates for the ${room.name}`}>CHECK DATES <span aria-hidden="true">↗</span></a></div></div></article>)}</div>
         <div className="stay-footnote"><span>Every stay comes with the little things that make a difference.</span><span>Choose dates above to send an availability request to our WhatsApp team.</span></div>
       </section>
+
+      <ResortGallery />
 
       <section className="experience-section section-pad" id="experiences">
         <div className="section-kicker"><span>03 / MORE TO EXPERIENCE</span><span>MADE FOR YOUR MOMENT</span></div>
