@@ -76,6 +76,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .button span { font-size: 15px; }
 .button-light { color: var(--resort-ink); background: var(--resort-cream); }
 .button-light:hover { background: white; }
+.button-red { color: white; background: #b4232c; }
+.button-red:hover { background: #8f1d27; }
 .button-dark { color: white; background: var(--resort-navy); }
 .button-dark:hover { background: #07183f; }
 .hero-bottom { bottom: 32px; align-items: center; color: rgb(255 255 255 / 86%); }

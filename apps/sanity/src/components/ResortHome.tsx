@@ -130,7 +130,7 @@ export default function ResortHome() {
           <p className="eyebrow eyebrow-light"><span /> A WARM WELCOME, BY THE LAKE</p>
           <h1 id="hero-title">Find your<br /><em>place to pause.</em></h1>
           <p className="hero-intro">A thoughtful stay in the heart of Kisumu—where Kenyan hospitality, unhurried moments, and the spirit of Lake Victoria meet.</p>
-          <a className="button button-light" href={bookingLink} target="_blank" rel="noreferrer">Book NOW <span aria-hidden="true">↗</span></a>
+          <a className="button button-red" href="#availability">Book NOW <span aria-hidden="true">↗</span></a>
         </div>
         <div className="hero-bottom"><span>5 MINUTES FROM KISUMU INTERNATIONAL AIRPORT</span><a href="#story">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
         <div className="hero-side-note">WESTERN KENYA&nbsp; / &nbsp;00°06′S 34°45′E</div>
