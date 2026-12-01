@@ -60,9 +60,9 @@ const experiences = [
   },
   {
     number: "02",
-    title: "Room for every occasion",
+    title: "Fresh food always",
     category: "GATHERINGS",
-    text: "From focused meetings to life's big celebrations, find a space that brings people together.",
+    text: "Sourced from local markets, impacting their socio-economic status positively.",
     image:
       "/c5dffca8-replacement-image-4.jpg",
     alt: "A chef preparing fresh vegetables in the resort kitchen",
