@@ -23,8 +23,8 @@ const rooms = [
     name: "Standard",
     detail: "A considered, comfortable retreat for solo travellers and couples.",
     image:
-      "/room-standard-replacement.jpg",
-    alt: "Double bed dressed in white linen and teal cushions on a wooden bed frame",
+      "/b00831e3-replacement-image-2.jpg",
+    alt: "Standard room with white bedding, purple accent pillows, and a timber bed frame.",
     size: "25 sqm",
     bed: "1 bed",
   },
@@ -32,8 +32,8 @@ const rooms = [
     name: "Deluxe",
     detail: "More room to unwind, with thoughtful details and garden views.",
     image:
-      "/room-deluxe-replacement.jpg",
-    alt: "A sitting area with a gray sofa beside a compact workspace",
+      "/b00831e3-replacement-image-1.jpg",
+    alt: "Deluxe room with white bedding, teal cushions, and dark curtains.",
     size: "32 sqm",
     bed: "1 queen bed",
   },
@@ -55,8 +55,8 @@ const experiences = [
     category: "DINING",
     text: "Settle in for Kenyan favourites, continental classics, and easy evenings at the bar.",
     image:
-      "/c5dffca8-replacement-image-3.jpg",
-    alt: "A selection of freshly prepared dishes served at the resort",
+      "/71b5e999-replacement-image-1.jpg",
+    alt: "Breakfast service with tea, toast, and a yellow orchid.",
   },
   {
     number: "02",
@@ -125,7 +125,7 @@ export default function ResortHome() {
       </header>
 
       <section className="hero" id="home" aria-labelledby="hero-title">
-        <div className="hero-image" role="img" aria-label="A tree-lined aerial view of the Grand Alton Resort" />
+        <div className="hero-image" role="img" aria-label="Exterior view of The Grand Alton Resort beneath a blue sky." />
         <div className="hero-shade" />
         <div className="hero-content">
           <h1 id="hero-title">Find your<br /><em>place to pause.</em></h1>
