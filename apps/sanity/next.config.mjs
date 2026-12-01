@@ -12,6 +12,7 @@ const config = {
     remotePatterns: [
       { hostname: "cdn.sanity.io", protocol: "https" },
       { hostname: "images.unsplash.com", protocol: "https" },
+      { hostname: "cdn.jsdelivr.net", protocol: "https", pathname: "/gh/glincker/thesvg@main/public/icons/**" },
     ],
   },
   typescript: {
