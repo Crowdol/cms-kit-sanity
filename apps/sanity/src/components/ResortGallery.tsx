@@ -6,29 +6,77 @@ import Image from "next/image";
 type GalleryGroup = "Rooms" | "Dining" | "Spaces";
 type GalleryFilter = "All" | GalleryGroup;
 
-const sections = [
-  { start: 1, end: 16, label: "Family Room", group: "Rooms" },
-  { start: 17, end: 21, label: "Deluxe Rooms", group: "Rooms" },
-  { start: 22, end: 31, label: "Standard Rooms", group: "Rooms" },
-  { start: 32, end: 39, label: "Restaurant", group: "Dining" },
-  { start: 40, end: 44, label: "Reception Area", group: "Spaces" },
-  { start: 45, end: 50, label: "Food", group: "Dining" },
-  { start: 51, end: 60, label: "Conference Area", group: "Spaces" },
-  { start: 61, end: 68, label: "Balcony & Waiting Area", group: "Spaces" },
-] as const;
-
-const photos = Array.from({ length: 68 }, (_, index) => {
-  const number = index + 1;
-  const section = sections.find(({ start, end }) => number >= start && number <= end)!;
-
-  return {
-    number,
-    src: `/gallery/photo-${String(number).padStart(2, "0")}.jpg`,
-    label: section.label,
-    group: section.group as GalleryGroup,
-    alt: `Photo ${number} from the ${section.label} at The Grand Alton Resort.`,
-  };
-});
+const photos: {
+  number: number;
+  src: string;
+  label: string;
+  group: GalleryGroup;
+  alt: string;
+}[] = [
+  {
+    number: 1,
+    src: "/gallery/photo-01.jpg",
+    label: "Family Room",
+    group: "Rooms",
+    alt: "Double bed dressed in white linen and charcoal cushions in a guest room.",
+  },
+  {
+    number: 5,
+    src: "/gallery/photo-05.jpg",
+    label: "Guest Room",
+    group: "Rooms",
+    alt: "Guest room with a double bed on a timber frame and dark curtains.",
+  },
+  {
+    number: 22,
+    src: "/gallery/photo-22.jpg",
+    label: "Standard Room",
+    group: "Rooms",
+    alt: "Guest room with a double bed, sofa, and writing desk.",
+  },
+  {
+    number: 17,
+    src: "/gallery/photo-17.jpg",
+    label: "Dining Area",
+    group: "Dining",
+    alt: "A small dining area with a teal-clothed table beside large windows.",
+  },
+  {
+    number: 32,
+    src: "/gallery/photo-32.jpg",
+    label: "Restaurant",
+    group: "Dining",
+    alt: "Chef preparing food in the resort kitchen.",
+  },
+  {
+    number: 45,
+    src: "/gallery/photo-45.jpg",
+    label: "Food",
+    group: "Dining",
+    alt: "Freshly prepared fish served with greens and a side dish.",
+  },
+  {
+    number: 40,
+    src: "/gallery/photo-40.jpg",
+    label: "Reception Area",
+    group: "Spaces",
+    alt: "A softly furnished sitting area with a sofa and side table.",
+  },
+  {
+    number: 51,
+    src: "/gallery/photo-51.jpg",
+    label: "Conference Area",
+    group: "Spaces",
+    alt: "Tables and chairs arranged in a covered open-air resort space.",
+  },
+  {
+    number: 61,
+    src: "/gallery/photo-61.jpg",
+    label: "Balcony & Waiting Area",
+    group: "Spaces",
+    alt: "Outdoor seating on the resort balcony with black chairs and wooden tables.",
+  },
+];
 
 const filters: { value: GalleryFilter; label: string }[] = [
   { value: "All", label: "All photos" },
@@ -39,9 +87,7 @@ const filters: { value: GalleryFilter; label: string }[] = [
 
 export default function ResortGallery() {
   const [filter, setFilter] = useState<GalleryFilter>("All");
-  const [showAll, setShowAll] = useState(false);
   const matchingPhotos = filter === "All" ? photos : photos.filter((photo) => photo.group === filter);
-  const visiblePhotos = showAll ? matchingPhotos : matchingPhotos.slice(0, 12);
 
   return (
     <section className="gallery-section section-pad" id="gallery" aria-labelledby="gallery-title">
@@ -61,10 +107,7 @@ export default function ResortGallery() {
               type="button"
               key={option.value}
               aria-pressed={filter === option.value}
-              onClick={() => {
-                setFilter(option.value);
-                setShowAll(false);
-              }}
+              onClick={() => setFilter(option.value)}
             >
               {option.label}
             </button>
@@ -73,7 +116,7 @@ export default function ResortGallery() {
         <span className="gallery-count" aria-live="polite">{matchingPhotos.length} photos</span>
       </div>
       <div className="gallery-grid" id="gallery-grid">
-        {visiblePhotos.map((photo) => (
+        {matchingPhotos.map((photo) => (
           <figure className="gallery-card" key={photo.src}>
             <a className="gallery-photo" href={photo.src} target="_blank" rel="noreferrer" aria-label={`Open photo ${photo.number}: ${photo.label}`}>
               <Image
@@ -90,13 +133,6 @@ export default function ResortGallery() {
           </figure>
         ))}
       </div>
-      {matchingPhotos.length > 12 && (
-        <div className="gallery-more">
-          <button className="gallery-toggle" type="button" aria-controls="gallery-grid" onClick={() => setShowAll((current) => !current)}>
-            {showAll ? "Show fewer photos" : `View all ${matchingPhotos.length} photos`}
-          </button>
-        </div>
-      )}
     </section>
   );
 }

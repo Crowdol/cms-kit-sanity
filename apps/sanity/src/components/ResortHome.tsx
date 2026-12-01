@@ -127,9 +127,7 @@ export default function ResortHome() {
       <section className="hero" id="home" aria-labelledby="hero-title">
         <div className="hero-image" role="img" aria-label="A tree-lined aerial view of the Grand Alton Resort" />
         <div className="hero-shade" />
-        <div className="hero-meta"><span>EST. 2024</span><span>OTONGLO · KISUMU, KENYA</span></div>
         <div className="hero-content">
-          <p className="eyebrow eyebrow-light"><span /> A WARM WELCOME, BY THE LAKE</p>
           <h1 id="hero-title">Find your<br /><em>place to pause.</em></h1>
           <p className="hero-intro">A thoughtful stay in the heart of Kisumu—where Kenyan hospitality, unhurried moments, and the spirit of Lake Victoria meet.</p>
           <a className="button button-red" href="#availability">Book NOW <span aria-hidden="true">↗</span></a>
