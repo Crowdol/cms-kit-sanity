@@ -51,7 +51,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 .site-header { position: absolute; inset: 0 0 auto; z-index: 5; display: flex; align-items: center; justify-content: space-between; padding: 25px clamp(22px, 5.3vw, 84px); color: white; border-bottom: 1px solid rgb(255 255 255 / 22%); }
 .brand { display: inline-flex; align-items: center; color: inherit; }
-.brand-logo { display: block; width: 130px; height: 75px; object-fit: contain; object-position: center; filter: brightness(0) saturate(100%) invert(68%) sepia(34%) saturate(1135%) hue-rotate(192deg) brightness(105%) contrast(102%); }
+.brand-logo { display: block; width: 130px; height: 75px; object-fit: contain; object-position: center; filter: brightness(0) invert(1); }
 .footer-brand .brand-logo { width: 172px; height: 99px; filter: none; }
 .primary-nav { display: flex; align-items: center; gap: clamp(20px, 3vw, 46px); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
 .primary-nav a:not(.nav-book) { transition: opacity .2s ease; }
@@ -80,6 +80,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .button-light:hover { background: white; }
 .button-red { color: white; background: #b4232c; }
 .button-red:hover { background: #8f1d27; }
+.hero-content > .button-red { display: flex; width: fit-content; margin-left: auto; justify-content: space-between; }
+
 .button-dark { color: white; background: var(--resort-navy); }
 .button-dark:hover { background: #07183f; }
 .hero-bottom { bottom: 32px; align-items: center; color: rgb(255 255 255 / 86%); }
