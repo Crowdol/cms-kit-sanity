@@ -21,42 +21,36 @@ const formatBookingDate = (date: string) =>
 const rooms = [
   {
     name: "Standard",
-    detail: "A considered, comfortable retreat for solo travellers and couples.",
+    detail: "Cozy, comfortable accommodation equipped with essential modern resort amenities.",
     image:
       "/b00831e3-replacement-image-2.jpg",
     alt: "Standard room with white bedding, purple accent pillows, and a timber bed frame.",
-    size: "25 sqm",
-    bed: "1 bed",
   },
   {
     name: "Deluxe",
-    detail: "More room to unwind, with thoughtful details and garden views.",
+    detail: "Upgraded comfort featuring a double sized bed, private balcony with scenic views.",
     image:
       "/19bd4cca-replacement-image-1.jpg",
     alt: "Deluxe room with white bedding, teal cushions, and dark curtains.",
-    size: "32 sqm",
-    bed: "1 queen bed",
   },
   {
     name: "Family",
-    detail: "A generous stay made for slow mornings and longer escapes.",
+    detail: "Expansive layout with two beds and dual wardrobes for families.",
     image:
       "/19bd4cca-replacement-image-2.jpg",
     alt: "Guest room with a wooden bed frame, white linens, and teal cushions",
-    size: "38 sqm",
-    bed: "1 king bed",
   },
 ];
 
 const experiences = [
   {
     number: "01",
-    title: "A table worth lingering at",
+    title: "Event Spaces",
     category: "DINING",
-    text: "Settle in for Kenyan favourites, continental classics, and easy evenings at the bar.",
+    text: "Celebrate life's milestones in our versatile indoor and outdoor venues, designed to accommodate everything from corporate team-building retreats, birthday parties, baby showers, anniversaries, bridal showers, graduation parties, and family & friend get-togethers.",
     image:
-      "/71b5e999-replacement-image-1.jpg",
-    alt: "Breakfast service with tea, toast, and a yellow orchid.",
+      "/bba5c8fd-replacement-image-1.jpg",
+    alt: "An event space with a buffet and tables overlooking greenery.",
   },
   {
     number: "02",
@@ -64,8 +58,8 @@ const experiences = [
     category: "KITCHEN",
     text: "Sourced from local markets, impacting their socio-economic status positively.",
     image:
-      "/c5dffca8-replacement-image-4.jpg",
-    alt: "A chef preparing fresh vegetables in the resort kitchen",
+      "/bba5c8fd-replacement-image-2.jpg",
+    alt: "A conference room arranged with tables, chairs, and bottled water.",
   },
 ];
 
@@ -162,16 +156,16 @@ export default function ResortHome() {
 
       <section className="stay-section section-pad" id="stay">
         <div className="section-kicker"><span>02 / REST EASY</span><span>ROOMS &amp; SUITES</span></div>
-        <div className="section-heading-row"><div><p className="eyebrow">YOUR ROOM IS READY</p><h2>Stay a little <em>longer.</em></h2></div><p>Settle into a space that feels considered, comfortable, and entirely your own.</p></div>
-        <div className="room-grid">{rooms.map((room, index) => <article className="room-card" key={room.name}><a className="room-image" href="#availability" onClick={() => setSelectedRoom(room.name)} aria-label={`Choose dates for the ${room.name}`}><Image src={room.image} alt={room.alt} fill sizes="(max-width: 640px) 100vw, 33vw" /><span className="image-index">0{index + 1}</span><span className="image-arrow" aria-hidden="true">↗</span></a><div className="room-card-content"><div className="room-title-row"><h3>{room.name}</h3><span>{room.size}</span></div><p>{room.detail}</p><div className="room-bottom"><span>{room.bed}</span><a href="#availability" onClick={() => setSelectedRoom(room.name)} aria-label={`Choose dates for the ${room.name}`}>CHECK DATES <span aria-hidden="true">↗</span></a></div></div></article>)}</div>
+        <div className="section-heading-row"><div><p className="eyebrow">YOUR ROOM IS READY</p><h2>Stay a little <em>longer.</em></h2></div><p>Spacious, luxurious, designed for effortless comfort and well aerated.<br /><br />Each suite is fitted with plush bedding, generous wardrobe space, in-room entertainment, a dedicated workstation, and complimentary wash amenities for a seamless stay.</p></div>
+        <div className="room-grid">{rooms.map((room, index) => <article className="room-card" key={room.name}><a className="room-image" href="#availability" onClick={() => setSelectedRoom(room.name)} aria-label={`Choose dates for the ${room.name}`}><Image src={room.image} alt={room.alt} fill sizes="(max-width: 640px) 100vw, 33vw" /><span className="image-index">0{index + 1}</span><span className="image-arrow" aria-hidden="true">↗</span></a><div className="room-card-content"><div className="room-title-row"><h3>{room.name}</h3></div><p>{room.detail}</p><div className="room-bottom"><a href="#availability" onClick={() => setSelectedRoom(room.name)} aria-label={`Choose dates for the ${room.name}`}>CHECK DATES <span aria-hidden="true">↗</span></a></div></div></article>)}</div>
       </section>
 
       <section className="gather-section" id="gather"><div className="gather-image" role="img" aria-label="A bright dining room with turquoise tablecloths and wooden chairs" /><div className="gather-shade" /><div className="gather-content"><p className="eyebrow eyebrow-light">RESTAURANT &amp; DINING</p><h2>Some moments<br />deserve <em>a little more.</em></h2><p>Indulge in a rich culinary experience featuring a diverse menu of local specialties and international favorites, freshly prepared by our expert chefs.<br />Whether you are enjoying a relaxed breakfast, a hearty lunch, a romantic dinner, a quick refreshment, or group meals our dining spaces offer the perfect ambiance for every meal.</p><a className="button button-light" href="mailto:thegrandaltonresort@gmail.com?subject=Event%20enquiry">Let&apos;s plan something <span aria-hidden="true">↗</span></a></div></section>
 
       <section className="experience-section section-pad" id="experiences">
         <div className="section-kicker"><span>03 / MORE TO EXPERIENCE</span><span>MADE FOR YOUR MOMENT</span></div>
-        <div className="experience-heading"><p className="eyebrow">A STAY, YOUR WAY</p><h2>Good days<br />come <em>naturally.</em></h2><p>From the first coffee to the last toast, find your own rhythm at The Grand Alton Resort.</p></div>
-        <div className="experience-grid">{experiences.map((experience) => <article className="experience-card" key={experience.number}><a href={experience.category === "DINING" ? "tel:+254794000020" : "mailto:thegrandaltonresort@gmail.com"} aria-label={`Enquire about ${experience.category.toLowerCase()}`} className="experience-image"><Image src={experience.image} alt={experience.alt} fill sizes="(max-width: 640px) 100vw, 50vw" /><span>{experience.number}</span></a><div className="experience-caption"><div><span className="eyebrow">{experience.category}</span><h3>{experience.title}</h3><p>{experience.text}</p></div><a className="round-link" href={experience.category === "DINING" ? "tel:+254794000020" : "mailto:thegrandaltonresort@gmail.com"} aria-label={`Contact us about ${experience.category.toLowerCase()}`}>↗</a></div></article>)}</div>
+        <div className="experience-heading"><p className="eyebrow">Good days come naturally with Conference &amp; Event Facility</p><h2>Conference &amp; Event Facility</h2><p>Host seamless business gatherings in our spacious, well-equipped conference rooms tailored for both intimate and large-scale meetings. We provide essential presentation materials alongside diverse, customizable meal and refreshment packages to keep your delegates energized and productive.</p></div>
+        <div className="experience-grid">{experiences.map((experience) => <article className="experience-card" key={experience.number}><a href={experience.category === "DINING" ? "tel:+254794000020" : "mailto:thegrandaltonresort@gmail.com"} aria-label={`Enquire about ${experience.number === "01" ? "event spaces" : "conference facilities"}`} className="experience-image"><Image src={experience.image} alt={experience.alt} fill sizes="(max-width: 640px) 100vw, 50vw" /><span>{experience.number}</span></a>{experience.number === "01" && <div className="experience-caption"><div><h3>{experience.title}</h3><p>{experience.text}</p></div><a className="round-link" href="tel:+254794000020" aria-label="Contact us about event spaces">↗</a></div>}</article>)}</div>
       </section>
 
       <section className="transport-section" id="transport" aria-labelledby="transport-title">
