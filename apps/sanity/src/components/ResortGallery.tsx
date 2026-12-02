@@ -16,21 +16,21 @@ const photos: {
   {
     number: 1,
     src: "/5d95e584-replacement-image-1.jpg",
-    label: "Family Room",
+    label: "Conference Room",
     group: "Rooms",
     alt: "Conference tables and chairs overlooking greenery.",
   },
   {
     number: 5,
-    src: "/5d95e584-replacement-image-2.jpg",
-    label: "Guest Room",
+    src: "/cda127a5-replacement-image-1.jpg",
+    label: "Conference Room",
     group: "Rooms",
-    alt: "Conference room tables dressed in teal and white linens.",
+    alt: "Wine bottles and glasses on a teal-covered table by a window.",
   },
   {
     number: 22,
     src: "/5d95e584-replacement-image-3.jpg",
-    label: "Standard Room",
+    label: "Conference Room",
     group: "Rooms",
     alt: "Conference room with tables arranged for a meeting.",
   },
@@ -64,10 +64,10 @@ const photos: {
   },
   {
     number: 51,
-    src: "/gallery/photo-51.jpg",
-    label: "Conference Area",
+    src: "/bbeecfa6-replacement-image-1.jpg",
+    label: "Waiting and/or Relaxing Area",
     group: "Spaces",
-    alt: "Tables and chairs arranged in a covered open-air resort space.",
+    alt: "A seating area with barrel tables and red-cushioned chairs by large windows.",
   },
   {
     number: 61,
@@ -80,7 +80,7 @@ const photos: {
 
 const filters: { value: GalleryFilter; label: string }[] = [
   { value: "All", label: "All photos" },
-  { value: "Rooms", label: "More Rooms" },
+  { value: "Rooms", label: "Conference Rooms" },
   { value: "Dining", label: "Dining & Restaurant" },
   { value: "Spaces", label: "Events Spaces" },
 ];
