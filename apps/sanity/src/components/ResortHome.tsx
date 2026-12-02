@@ -32,7 +32,7 @@ const rooms = [
     name: "Deluxe",
     detail: "More room to unwind, with thoughtful details and garden views.",
     image:
-      "/b00831e3-replacement-image-1.jpg",
+      "/19bd4cca-replacement-image-1.jpg",
     alt: "Deluxe room with white bedding, teal cushions, and dark curtains.",
     size: "32 sqm",
     bed: "1 queen bed",
@@ -41,8 +41,8 @@ const rooms = [
     name: "Family",
     detail: "A generous stay made for slow mornings and longer escapes.",
     image:
-      "/room-family-replacement.jpg",
-    alt: "Family room with sleeping and sitting areas",
+      "/19bd4cca-replacement-image-2.jpg",
+    alt: "Guest room with a wooden bed frame, white linens, and teal cushions",
     size: "38 sqm",
     bed: "1 king bed",
   },
@@ -128,8 +128,7 @@ export default function ResortHome() {
         <div className="hero-image" role="img" aria-label="Exterior view of The Grand Alton Resort beneath a blue sky." />
         <div className="hero-shade" />
         <div className="hero-content">
-          <h1 id="hero-title">Find your<br /><em>place to pause.</em></h1>
-          <p className="hero-intro">A thoughtful stay in the heart of Kisumu—where Kenyan hospitality, unhurried moments, and the spirit of Lake Victoria meet.</p>
+          <h1 id="hero-title">Creating an Unforgettable Experience</h1>
           <a className="button button-red" href="#availability">Book NOW <span aria-hidden="true">↗</span></a>
         </div>
         <div className="hero-bottom"><span>5 MINUTES FROM KISUMU INTERNATIONAL AIRPORT</span><a href="#story">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
@@ -148,14 +147,14 @@ export default function ResortHome() {
       </section>
 
       <section className="story section-pad" id="story">
-        <div className="section-kicker"><span>01 / A SENSE OF PLACE</span><span>OTONGLO, KISUMU</span></div>
+        <div className="section-kicker"><span>01 / A SENSE OF PLACE</span><span>Korando, Riat Airport</span></div>
         <div className="story-grid">
           <div className="story-heading"><p className="eyebrow">THE GRAND ALTON RESORT</p><h2>A little closer<br />to <em>what matters.</em></h2></div>
           <div className="story-copy"><p className="lead">Just five minutes from the airport, a different pace is waiting.</p><p>At The Grand Alton Resort, the warmth of Kenyan hospitality comes naturally. Come for a restful night, a table shared with friends, or a celebration worth remembering. Stay for the feeling of being looked after.</p><a className="text-link" href="https://maps.google.com/?q=The+Grand+Alton+Resort+Kisumu" target="_blank" rel="noreferrer">Find us in Kisumu <span aria-hidden="true">↗</span></a></div>
         </div>
         <div className="story-visuals">
-          <figure className="story-photo story-photo-main"><Image src="/c5dffca8-replacement-image-1.jpg" alt="The Grand Alton Resort exterior viewed from the entrance drive" fill sizes="(max-width: 640px) 65vw, 60vw" /><figcaption>YOUR OWN QUIET CORNER</figcaption></figure>
-          <figure className="story-photo story-photo-detail"><Image src="/c5dffca8-replacement-image-2.jpg" alt="The resort facade and entrance steps beneath a clear sky" fill sizes="(max-width: 640px) 40vw, 30vw" /></figure>
+          <figure className="story-photo story-photo-main"><Image src="/d8f96c76-replacement-image-1.jpg" alt="The Grand Alton Resort exterior illuminated at night" fill sizes="(max-width: 640px) 65vw, 60vw" /><figcaption>YOUR OWN QUIET CORNER</figcaption></figure>
+          <figure className="story-photo story-photo-detail"><Image src="/d8f96c76-replacement-image-2.jpg" alt="The resort reception desk decorated with white flowers" fill sizes="(max-width: 640px) 40vw, 30vw" /></figure>
           <div className="story-note"><span className="note-mark">GA</span><p>Thoughtfully hosted.<br /><em>Wonderfully Kisumu.</em></p><span className="note-rule" /></div>
         </div>
         <div className="stat-row"><div><strong>5 <small>min</small></strong><span>from Kisumu International Airport</span></div><div><strong>5</strong><span>conference facilities available</span></div><div><strong>2024</strong><span>welcoming guests since</span></div><a className="text-link" href="tel:+254794000020">Talk to our team <span aria-hidden="true">↗</span></a></div>
@@ -167,7 +166,7 @@ export default function ResortHome() {
         <div className="room-grid">{rooms.map((room, index) => <article className="room-card" key={room.name}><a className="room-image" href="#availability" onClick={() => setSelectedRoom(room.name)} aria-label={`Choose dates for the ${room.name}`}><Image src={room.image} alt={room.alt} fill sizes="(max-width: 640px) 100vw, 33vw" /><span className="image-index">0{index + 1}</span><span className="image-arrow" aria-hidden="true">↗</span></a><div className="room-card-content"><div className="room-title-row"><h3>{room.name}</h3><span>{room.size}</span></div><p>{room.detail}</p><div className="room-bottom"><span>{room.bed}</span><a href="#availability" onClick={() => setSelectedRoom(room.name)} aria-label={`Choose dates for the ${room.name}`}>CHECK DATES <span aria-hidden="true">↗</span></a></div></div></article>)}</div>
       </section>
 
-      <section className="gather-section" id="gather"><div className="gather-image" role="img" aria-label="A bright dining room with turquoise tablecloths and wooden chairs" /><div className="gather-shade" /><div className="gather-content"><p className="eyebrow eyebrow-light">CONFERENCES &amp; EVENTS</p><h2>Some moments<br />deserve <em>a little more.</em></h2><p>With five conference facilities and a team who cares about the details, we make room for the moments you will talk about for years.</p><a className="button button-light" href="mailto:thegrandaltonresort@gmail.com?subject=Event%20enquiry">Let&apos;s plan something <span aria-hidden="true">↗</span></a></div><span className="gather-caption">CELEBRATIONS · MEETINGS · THE IN-BETWEEN</span></section>
+      <section className="gather-section" id="gather"><div className="gather-image" role="img" aria-label="A bright dining room with turquoise tablecloths and wooden chairs" /><div className="gather-shade" /><div className="gather-content"><p className="eyebrow eyebrow-light">RESTAURANT &amp; DINING</p><h2>Some moments<br />deserve <em>a little more.</em></h2><p>Indulge in a rich culinary experience featuring a diverse menu of local specialties and international favorites, freshly prepared by our expert chefs.<br />Whether you are enjoying a relaxed breakfast, a hearty lunch, a romantic dinner, a quick refreshment, or group meals our dining spaces offer the perfect ambiance for every meal.</p><a className="button button-light" href="mailto:thegrandaltonresort@gmail.com?subject=Event%20enquiry">Let&apos;s plan something <span aria-hidden="true">↗</span></a></div></section>
 
       <section className="experience-section section-pad" id="experiences">
         <div className="section-kicker"><span>03 / MORE TO EXPERIENCE</span><span>MADE FOR YOUR MOMENT</span></div>
@@ -188,7 +187,7 @@ export default function ResortHome() {
       <ResortGallery />
 
       <footer className="site-footer">
-        <div className="footer-top"><div><a className="brand footer-brand" href="#home" aria-label="The Grand Alton Resort home"><Image className="brand-logo" src="/grand-alton-footer-logo-white-source.webp" alt="The Grand Alton Resort — Grand moments start here" width={1334} height={768} /></a></div><div className="footer-column"><span className="eyebrow">LOCATION</span><p>Korando, behind Kodiaga Prison<br />Kisumu, Western Kenya</p><a href="https://maps.google.com/?q=The+Grand+Alton+Resort+Kisumu" target="_blank" rel="noreferrer">GET DIRECTIONS ↗</a></div><div className="footer-column"><span className="eyebrow">ENQUIRE</span><a className="footer-contact-link" href="tel:+254794000020"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.19 18a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.09 3.18 2 2 0 0 1 4.08 1h3a2 2 0 0 1 2 1.72l.4 2.8a2 2 0 0 1-.57 1.67L7.1 9a16 16 0 0 0 6 6l1.81-1.81a2 2 0 0 1 1.67-.57l2.8.4A2 2 0 0 1 22 16.92Z" /></svg><span>+254 794 000 020</span></a><a className="footer-contact-link" href="mailto:thegrandaltonresort@gmail.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg><span>thegrandaltonresort<wbr />@gmail.com</span></a><span className="eyebrow">FOLLOW</span><div className="footer-social-links"><a href="https://www.instagram.com/thegrandaltonresort/" target="_blank" rel="noreferrer"><Image className="social-platform-icon" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/instagram/mono.svg" alt="" width={16} height={16} />Instagram ↗</a><a href="https://web.facebook.com/profile.php?id=61560455583316" target="_blank" rel="noreferrer"><Image className="social-platform-icon" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/facebook/mono.svg" alt="" width={16} height={16} />Facebook ↗</a><a href="https://www.tiktok.com/@thegrandaltonresort" target="_blank" rel="noreferrer"><Image className="social-platform-icon" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/tiktok/mono.svg" alt="" width={16} height={16} />TikTok ↗</a></div></div><a className="footer-book" href={bookingLink} target="_blank" rel="noreferrer">Your Kisumu<br /><em>stay starts here.</em><span aria-hidden="true">↗</span></a></div>
+        <div className="footer-top"><div><a className="brand footer-brand" href="#home" aria-label="The Grand Alton Resort home"><Image className="brand-logo" src="/grand-alton-footer-logo-white-source.webp" alt="The Grand Alton Resort — Grand moments start here" width={1334} height={768} /></a></div><div className="footer-column"><span className="eyebrow">LOCATION</span><p>Korando, Riat Airport, behind Kodiaga Prison<br />Kisumu, Western Kenya</p><a href="https://maps.google.com/?q=The+Grand+Alton+Resort+Kisumu" target="_blank" rel="noreferrer">GET DIRECTIONS ↗</a></div><div className="footer-column"><span className="eyebrow">ENQUIRE</span><a className="footer-contact-link" href="tel:+254794000020"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.19 18a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.09 3.18 2 2 0 0 1 4.08 1h3a2 2 0 0 1 2 1.72l.4 2.8a2 2 0 0 1-.57 1.67L7.1 9a16 16 0 0 0 6 6l1.81-1.81a2 2 0 0 1 1.67-.57l2.8.4A2 2 0 0 1 22 16.92Z" /></svg><span>+254 794 000 020</span></a><a className="footer-contact-link" href="mailto:thegrandaltonresort@gmail.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg><span>thegrandaltonresort<wbr />@gmail.com</span></a><span className="eyebrow">FOLLOW</span><div className="footer-social-links"><a href="https://www.instagram.com/thegrandaltonresort/" target="_blank" rel="noreferrer"><Image className="social-platform-icon" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/instagram/mono.svg" alt="" width={16} height={16} />Instagram ↗</a><a href="https://web.facebook.com/profile.php?id=61560455583316" target="_blank" rel="noreferrer"><Image className="social-platform-icon" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/facebook/mono.svg" alt="" width={16} height={16} />Facebook ↗</a><a href="https://www.tiktok.com/@thegrandaltonresort" target="_blank" rel="noreferrer"><Image className="social-platform-icon" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/tiktok/mono.svg" alt="" width={16} height={16} />TikTok ↗</a></div></div><a className="footer-book" href={bookingLink} target="_blank" rel="noreferrer">Your Kisumu<br /><em>stay starts here.</em><span aria-hidden="true">↗</span></a></div>
         <div className="footer-bottom"><span>© THE GRAND ALTON RESORT</span><a href="https://crowdol.com" target="_blank" rel="noreferrer">MADE WITH CARE IN KISUMU, KENYA</a><a href="#home">BACK TO TOP ↑</a></div>
       </footer>
     </main>
