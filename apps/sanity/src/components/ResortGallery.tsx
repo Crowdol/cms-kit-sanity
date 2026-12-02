@@ -15,24 +15,24 @@ const photos: {
 }[] = [
   {
     number: 1,
-    src: "/gallery/photo-01.jpg",
+    src: "/5d95e584-replacement-image-1.jpg",
     label: "Family Room",
     group: "Rooms",
-    alt: "Double bed dressed in white linen and charcoal cushions in a guest room.",
+    alt: "Conference tables and chairs overlooking greenery.",
   },
   {
     number: 5,
-    src: "/gallery/photo-05.jpg",
+    src: "/5d95e584-replacement-image-2.jpg",
     label: "Guest Room",
     group: "Rooms",
-    alt: "Guest room with a double bed on a timber frame and dark curtains.",
+    alt: "Conference room tables dressed in teal and white linens.",
   },
   {
     number: 22,
-    src: "/gallery/photo-22.jpg",
+    src: "/5d95e584-replacement-image-3.jpg",
     label: "Standard Room",
     group: "Rooms",
-    alt: "Guest room with a double bed, sofa, and writing desk.",
+    alt: "Conference room with tables arranged for a meeting.",
   },
   {
     number: 17,
@@ -80,9 +80,9 @@ const photos: {
 
 const filters: { value: GalleryFilter; label: string }[] = [
   { value: "All", label: "All photos" },
-  { value: "Rooms", label: "Rooms" },
-  { value: "Dining", label: "Dining" },
-  { value: "Spaces", label: "Spaces" },
+  { value: "Rooms", label: "More Rooms" },
+  { value: "Dining", label: "Dining & Restaurant" },
+  { value: "Spaces", label: "Events Spaces" },
 ];
 
 export default function ResortGallery() {
