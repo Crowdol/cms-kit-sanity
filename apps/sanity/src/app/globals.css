@@ -61,7 +61,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .menu-toggle { display: none; }
 .hero { position: relative; min-height: min(850px, 92vh); min-height: min(850px, 92svh); display: flex; align-items: center; overflow: hidden; color: white; background: #344363; }
 .hero-image, .hero-shade, .gather-image, .gather-shade { position: absolute; inset: 0; }
-.hero-image { background-image: url('/grand-alton-hero.jpg'); background-position: center 49%; background-size: cover; transform: scale(1.015); }
+.hero-image { background-image: url('https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202026-12-01%20at%2023.59.23-pW1q29PhXslp7PnrndICPVvAF1m3zF.jpeg'); background-position: center 49%; background-size: cover; transform: scale(1.015); }
 .hero-shade { background: linear-gradient(90deg, rgb(8 21 51 / 69%) 0%, rgb(8 21 51 / 37%) 48%, rgb(8 21 51 / 10%) 100%), linear-gradient(0deg, rgb(8 21 51 / 38%), transparent 35%); }
 .hero-meta, .hero-bottom { position: absolute; z-index: 1; left: clamp(24px, 5.3vw, 84px); right: clamp(24px, 5.3vw, 84px); display: flex; justify-content: space-between; font-size: 9px; letter-spacing: .18em; }
 .hero-meta { top: 116px; }
@@ -187,8 +187,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .experience-section { padding-bottom: 110px; background-color: var(--color-white, #fff); }
 .experience-heading { position: relative; padding: 52px 0 35px; }
 .experience-heading .eyebrow { margin-bottom: 16px; font-size: 12px; text-transform: uppercase; }
-.experience-heading h2 { margin: 0; max-width: calc(100% - 340px); }
-.experience-heading > p:last-child { position: absolute; right: 0; bottom: 35px; width: 300px; max-width: 100%; color: var(--resort-muted); font-size: 12px; line-height: 1.8; }
+.experience-heading h2 { margin: 0; max-width: calc(100% - 540px); }
+.experience-heading > p:last-child { position: absolute; right: 0; bottom: 35px; width: 500px; max-width: 100%; color: var(--resort-muted); font-size: 12px; line-height: 1.8; }
 #experiences > .experience-heading > p:nth-of-type(2) { font-size: 14px; }
 .experience-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
 .experience-card:nth-child(2) { margin-top: 100px; }
@@ -201,6 +201,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 #experiences .experience-card:nth-of-type(1) > .experience-caption > div > p { font-size: 14px; }
 .round-link { flex: 0 0 auto; display: grid; place-items: center; align-self: center; width: 42px; height: 42px; border: 1px solid #c9c7bc; border-radius: 50%; transition: background .2s ease; }
 .round-link:hover { background: var(--resort-paper); }
+#experiences .experience-card:first-of-type > .experience-caption > .round-link,
+#gather > .gather-content > .button-light { color: var(--resort-ink); background: var(--color-bgColor); }
 .gather-section { position: relative; display: flex; align-items: center; min-height: 570px; overflow: hidden; color: white; background: #354462; }
 .gather-image { background-image: url('https://hebbkx1anhila5yf.public.blob.vercel-storage.com/con1-aA3p7xMv9GMK8ksGoHRMLDSkUvDVX5.jpg'); background-position: center 55%; background-size: cover; }
 .gather-shade { background: linear-gradient(90deg, rgb(8 21 51 / 72%), rgb(8 21 51 / 25%) 70%), linear-gradient(0deg, rgb(8 21 51 / 24%), transparent 40%); }
