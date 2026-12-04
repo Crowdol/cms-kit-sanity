@@ -180,7 +180,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .gallery-photo img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
 .gallery-photo:hover img { transform: scale(1.035); }
 .gallery-caption { display: flex; justify-content: space-between; gap: 8px; padding-top: 10px; color: var(--resort-ink); font-size: 9px; line-height: 1.4; }
-.gallery-caption span:last-child { flex: 0 0 auto; color: var(--color-gallery-olive); font-variant-numeric: tabular-nums; }
+.gallery-caption span:nth-child(2) { flex: 0 0 auto; color: var(--color-gallery-olive); font-variant-numeric: tabular-nums; }
 .gallery-more { display: flex; justify-content: center; margin-top: 38px; }
 .gallery-toggle { min-height: 46px; padding: 0 20px; border: 1px solid var(--color-gallery-olive); color: var(--color-gallery-olive); background: transparent; font-size: 9px; letter-spacing: .1em; text-transform: uppercase; cursor: pointer; transition: color .2s ease, background .2s ease; }
 .gallery-toggle:hover { color: white; background: var(--color-gallery-olive); }
@@ -210,6 +210,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .gather-content .eyebrow { margin-bottom: 19px; }
 .gather-content h2 { margin: 0; font-size: clamp(52px, 7vw, 92px); }
 .gather-content > p:not(.eyebrow) { max-width: 420px; margin: 23px 0 28px; color: rgb(255 255 255 / 82%); font-size: 13px; line-height: 1.8; }
+#gather > .gather-content > p:nth-of-type(2) { font-size: 16px; }
+#transport > .transport-content > p:nth-of-type(2) { font-size: 14px; }
+#gallery .gallery-filter:nth-of-type(-n+4) { font-size: 12px; }
+#gallery-grid > .gallery-card:nth-of-type(-n+9) > .gallery-caption > span:first-of-type { font-size: 12px; }
+#story > .story-visuals { width: 800px; max-width: 100%; }
+#story > .story-visuals > .story-photo-main > img { width: 475px !important; max-width: none; object-fit: fill; }
+#story > .story-visuals > .story-photo-detail > img { width: 475px !important; max-width: none; }
 .gather-caption { position: absolute; right: 30px; bottom: 24px; z-index: 1; font-size: 8px; letter-spacing: .18em; }
 .site-footer { padding: 58px clamp(24px, 8.3vw, 132px) 20px; background: var(--resort-navy); color: #fff; }
 .site-footer .footer-book,

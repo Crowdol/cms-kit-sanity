@@ -113,7 +113,6 @@ export default function ResortGallery() {
             </button>
           ))}
         </div>
-        <span className="gallery-count" aria-live="polite">{matchingPhotos.length} photos</span>
       </div>
       <div className="gallery-grid" id="gallery-grid">
         {matchingPhotos.map((photo) => (
@@ -128,7 +127,6 @@ export default function ResortGallery() {
             </a>
             <figcaption className="gallery-caption">
               <span>{photo.label}</span>
-              <span aria-hidden="true">{String(photo.number).padStart(2, "0")}</span>
             </figcaption>
           </figure>
         ))}
