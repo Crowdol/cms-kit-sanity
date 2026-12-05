@@ -3,91 +3,60 @@
 import { useState } from "react";
 import Image from "next/image";
 
-type GalleryGroup = "Rooms" | "Dining" | "Spaces";
-type GalleryFilter = "All" | GalleryGroup;
+type GalleryGroup = "Conference Facilities" | "Events" | "Restaurant" | "Food" | "Balcony & Waiting Area";
+type GalleryFilter = "All photos" | GalleryGroup;
 
-const photos: {
-  number: number;
-  src: string;
-  label: string;
-  group: GalleryGroup;
-  alt: string;
-}[] = [
+const groups: { name: GalleryGroup; photos: { src: string; alt: string }[] }[] = [
   {
-    number: 1,
-    src: "/5d95e584-replacement-image-1.jpg",
-    label: "Conference Room",
-    group: "Rooms",
-    alt: "Conference tables and chairs overlooking greenery.",
+    name: "Conference Facilities",
+    photos: [
+      { src: "/gallery/document-01.jpg", alt: "Conference tables arranged in a U shape with teal tablecloths." },
+      { src: "/gallery/document-02.jpg", alt: "Conference tables set beside windows overlooking greenery." },
+      { src: "/gallery/document-03.jpg", alt: "A conference room prepared for a meeting." },
+      { src: "/gallery/document-04.jpg", alt: "A teal-covered table in a conference room." },
+    ],
   },
   {
-    number: 5,
-    src: "/cda127a5-replacement-image-1.jpg",
-    label: "Conference Room",
-    group: "Rooms",
-    alt: "Wine bottles and glasses on a teal-covered table by a window.",
+    name: "Events",
+    photos: [
+      { src: "/gallery/document-05.jpg", alt: "Tables decorated with flowers and red petals for an event." },
+      { src: "/gallery/document-06.jpg", alt: "Event tables set with water and flowers overlooking greenery." },
+      { src: "/gallery/document-07.jpg", alt: "Wine and glasses on a teal-covered table by a window." },
+      { src: "/gallery/document-08.jpg", alt: "Buffet and dining tables set up for an event." },
+    ],
   },
   {
-    number: 22,
-    src: "/5d95e584-replacement-image-3.jpg",
-    label: "Conference Room",
-    group: "Rooms",
-    alt: "Conference room with tables arranged for a meeting.",
+    name: "Restaurant",
+    photos: [
+      { src: "/gallery/document-09.jpg", alt: "Restaurant dining room with round tables and wooden chairs." },
+      { src: "/gallery/document-10.jpg", alt: "A restaurant team member holding a menu." },
+      { src: "/gallery/document-11.jpg", alt: "Restaurant tables set with teal tablecloths." },
+    ],
   },
   {
-    number: 17,
-    src: "/gallery/photo-17.jpg",
-    label: "Dining Area",
-    group: "Dining",
-    alt: "A small dining area with a teal-clothed table beside large windows.",
+    name: "Food",
+    photos: [
+      { src: "/gallery/photo-45.jpg", alt: "Fish served with greens, ugali and watermelon." },
+      { src: "/gallery/photo-46.jpg", alt: "A breakfast tray with tea, toast and fruit." },
+      { src: "/gallery/photo-50.jpg", alt: "Fish served with rice and lemon." },
+      { src: "/gallery/photo-49.jpg", alt: "A bowl of cooked meat with green peppers." },
+    ],
   },
   {
-    number: 32,
-    src: "/gallery/photo-32.jpg",
-    label: "Restaurant",
-    group: "Dining",
-    alt: "Chef preparing food in the resort kitchen.",
+    name: "Balcony & Waiting Area",
+    photos: [
+      { src: "/gallery/photo-68.jpg", alt: "Barrel tables and red-cushioned chairs by the windows." },
+      { src: "/gallery/document-17.jpg", alt: "A waiting area furnished with grey sofas." },
+      { src: "/gallery/photo-62.jpg", alt: "A covered balcony with plants and tables." },
+      { src: "/gallery/photo-61.jpg", alt: "Balcony tables and chairs overlooking greenery." },
+    ],
   },
-  {
-    number: 45,
-    src: "/gallery/photo-45.jpg",
-    label: "Food",
-    group: "Dining",
-    alt: "Freshly prepared fish served with greens and a side dish.",
-  },
-  {
-    number: 40,
-    src: "/gallery/photo-40.jpg",
-    label: "Reception Area",
-    group: "Spaces",
-    alt: "A softly furnished sitting area with a sofa and side table.",
-  },
-  {
-    number: 51,
-    src: "/bbeecfa6-replacement-image-1.jpg",
-    label: "Waiting and/or Relaxing Area",
-    group: "Spaces",
-    alt: "A seating area with barrel tables and red-cushioned chairs by large windows.",
-  },
-  {
-    number: 61,
-    src: "/gallery/photo-61.jpg",
-    label: "Balcony & Waiting Area",
-    group: "Spaces",
-    alt: "Outdoor seating on the resort balcony with black chairs and wooden tables.",
-  },
-];
-
-const filters: { value: GalleryFilter; label: string }[] = [
-  { value: "All", label: "All photos" },
-  { value: "Rooms", label: "Conference Rooms" },
-  { value: "Dining", label: "Dining & Restaurant" },
-  { value: "Spaces", label: "Events Spaces" },
 ];
 
 export default function ResortGallery() {
-  const [filter, setFilter] = useState<GalleryFilter>("All");
-  const matchingPhotos = filter === "All" ? photos : photos.filter((photo) => photo.group === filter);
+  const [filter, setFilter] = useState<GalleryFilter>("All photos");
+  const visibleGroups = filter === "All photos" ? groups : groups.filter((group) => group.name === filter);
+  const filters: GalleryFilter[] = ["All photos", ...groups.map((group) => group.name)];
 
   return (
     <section className="gallery-section section-pad" id="gallery" aria-labelledby="gallery-title">
@@ -105,30 +74,30 @@ export default function ResortGallery() {
             <button
               className="gallery-filter"
               type="button"
-              key={option.value}
-              aria-pressed={filter === option.value}
-              onClick={() => setFilter(option.value)}
+              key={option}
+              aria-pressed={filter === option}
+              onClick={() => setFilter(option)}
             >
-              {option.label}
+              {option}
             </button>
           ))}
         </div>
       </div>
-      <div className="gallery-grid" id="gallery-grid">
-        {matchingPhotos.map((photo) => (
-          <figure className="gallery-card" key={photo.src}>
-            <a className="gallery-photo" href={photo.src} target="_blank" rel="noreferrer" aria-label={`Open photo ${photo.number}: ${photo.label}`}>
-              <Image
-                src={photo.src}
-                alt={photo.alt}
-                fill
-                sizes="(max-width: 640px) 50vw, (max-width: 900px) 33vw, 25vw"
-              />
-            </a>
-            <figcaption className="gallery-caption">
-              <span>{photo.label}</span>
-            </figcaption>
-          </figure>
+      <div id="gallery-grid">
+        {visibleGroups.map((group) => (
+          <section className="gallery-group" key={group.name} aria-label={group.name}>
+            <h3 className="gallery-group-title">{group.name}</h3>
+            <div className="gallery-grid">
+              {group.photos.map((photo) => (
+                <figure className="gallery-card" key={photo.src}>
+                  <a className="gallery-photo" href={photo.src} target="_blank" rel="noreferrer" aria-label={`Open photo: ${photo.alt}`}>
+                    <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 640px) 50vw, (max-width: 900px) 33vw, 25vw" />
+                  </a>
+                  <figcaption className="gallery-caption"><span>{group.name}</span></figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
         ))}
       </div>
     </section>
