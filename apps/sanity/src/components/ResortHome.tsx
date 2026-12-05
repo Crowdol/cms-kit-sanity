@@ -151,7 +151,6 @@ export default function ResortHome() {
           <figure className="story-photo story-photo-detail"><Image src="/d8f96c76-replacement-image-2.jpg" alt="The resort reception desk decorated with white flowers" fill sizes="(max-width: 640px) 40vw, 30vw" /></figure>
           <div className="story-note"><span className="note-mark">GA</span><p>Thoughtfully hosted.<br /><em>Wonderfully Kisumu.</em></p><span className="note-rule" /></div>
         </div>
-        <div className="stat-row"><div><strong>5 <small>min</small></strong><span>from Kisumu International Airport</span></div><div><strong>5</strong><span>conference facilities available</span></div><div><strong>2024</strong><span>welcoming guests since</span></div><a className="text-link" href="tel:+254794000020">Talk to our team <span aria-hidden="true">↗</span></a></div>
       </section>
 
       <section className="stay-section section-pad" id="stay">

@@ -111,11 +111,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .story-visuals { position: relative; display: grid; grid-template-columns: 1.25fr .7fr; align-items: end; gap: 25px; min-height: 440px; margin-top: 50px; }
 .story-photo { position: relative; margin: 0; overflow: hidden; }
 .story-photo img, .room-image img, .experience-image img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
-.story-photo-detail img { object-fit: contain; }
 .story-photo:hover img, .room-image:hover img, .experience-image:hover img { transform: scale(1.035); }
 .story-photo-main { height: 430px; }
 .story-photo-main figcaption { position: absolute; bottom: 18px; left: 20px; color: white; font-size: 8px; letter-spacing: .17em; }
-.story-photo-detail { width: 300px; max-width: 100%; height: 290px; margin-bottom: 0; }
+.story-photo-detail { width: 100%; height: 290px; margin-bottom: 0; }
 .story-note { position: absolute; right: 0; bottom: -42px; display: flex; align-items: center; gap: 17px; padding: 18px 22px; background: var(--resort-paper); }
 .note-mark { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid var(--resort-gold); border-radius: 50%; color: var(--resort-navy); font-family: Georgia, serif; font-size: 12px; letter-spacing: -1px; }
 .story-note p { margin: 0; font-family: Georgia, serif; font-size: 14px; line-height: 1.4; }
@@ -216,9 +215,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 #transport > .transport-content > p:nth-of-type(2) { font-size: 14px; }
 #gallery .gallery-filter { font-size: 12px; }
 #gallery-grid .gallery-caption { font-size: 12px; }
-#story > .story-visuals { width: 800px; max-width: 100%; }
-#story > .story-visuals > .story-photo-main > img { width: 475px !important; max-width: none; object-fit: fill; }
-#story > .story-visuals > .story-photo-detail > img { width: 475px !important; max-width: none; }
 .gather-caption { position: absolute; right: 30px; bottom: 24px; z-index: 1; font-size: 8px; letter-spacing: .18em; }
 .site-footer { padding: 58px clamp(24px, 8.3vw, 132px) 20px; background: var(--resort-navy); color: #fff; }
 .site-footer .footer-book,
