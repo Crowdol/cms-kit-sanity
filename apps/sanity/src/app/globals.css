@@ -248,6 +248,16 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .footer-book > span { display: block; margin-top: 25px; color: var(--resort-navy); font-family: Arial, sans-serif; font-size: 15px; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 15px; padding-top: 17px; border-top: 1px solid #d4d1c6; color: var(--resort-muted); font-size: 12px; line-height: 1.6; letter-spacing: .06em; }
 .footer-bottom a { color: var(--resort-ink); }
+#story > .section-kicker > span { font-size: 12px; }
+#story > .story-grid > .story-heading > .eyebrow { font-size: 14px; }
+#story > .story-grid > .story-copy > p:nth-of-type(2) { width: 380.375px; max-width: 100%; }
+.site-footer > .footer-top > .footer-column:nth-of-type(2) > p { font-size: 14px; }
+.site-footer > .footer-top > .footer-column:nth-of-type(2) > a { font-size: 12px; }
+.site-footer > .footer-top > .footer-column:nth-of-type(2) > .eyebrow,
+.site-footer > .footer-top > .footer-column:nth-of-type(3) > .eyebrow { font-size: 12px; }
+.site-footer > .footer-top > .footer-column:nth-of-type(3) > .footer-contact-link > span,
+.site-footer > .footer-top > .footer-column:nth-of-type(3) > .footer-social-links > a { font-size: 14px; }
+.site-footer > .footer-top > .footer-book { padding-right: 12px; background-color: var(--color-bgColor); color: #0c0c0c; text-align: center; font-weight: 700; }
 
 @media (max-width: 900px) {
   .primary-nav { gap: 18px; font-size: 9px; }
